@@ -1,0 +1,53 @@
+[package]
+name = "learn-wgpu-compute-shader"
+version = "0.1.0"
+edition = "2021"
+description = "wgpu Compute Shader 학습용 예제 모음"
+authors = ["Learn wgpu"]
+
+[dependencies]
+# GPU 라이브러리 - wgpu v28.0 (최신)
+wgpu = "28.0"
+
+# 윈도우 생성 - winit 0.30
+winit = "0.30"
+
+# async 런타임을 간단하게 block_on으로 실행
+pollster = "0.4"
+
+# 바이트 레벨 캐스팅 (GPU 버퍼 ↔ Rust 타입)
+bytemuck = { version = "1.14", features = ["derive"] }
+
+# 이미지 로딩/저장 (Exercise 3용)
+image = "0.25"
+
+# 로깅
+env_logger = "0.11"
+log = "0.4"
+
+# 랜덤 (Game of Life 초기화용)
+rand = "0.8"
+
+# ============================================
+# 바이너리 정의 - 각 Exercise별로 별도 실행 파일
+# ============================================
+
+[[bin]]
+name = "exercise1"
+path = "src/bin/exercise1.rs"
+
+[[bin]]
+name = "exercise2"
+path = "src/bin/exercise2.rs"
+
+[[bin]]
+name = "exercise3"
+path = "src/bin/exercise3.rs"
+
+[[bin]]
+name = "exercise4"
+path = "src/bin/exercise4.rs"
+
+[[bin]]
+name = "exercise5"
+path = "src/bin/exercise5.rs"
